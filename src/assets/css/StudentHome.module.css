@@ -1,0 +1,409 @@
+/* studentHome.module.css */
+
+.container {
+  display: flex;
+  flex-direction: column;
+}
+
+.firstRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.welcomeCard {
+  display: flex;
+  flex-direction: row;
+  background-color: white;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.welcomeContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.welcomeTitle {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.welcomeText {
+  padding-top: 0.75rem;
+  width: 290px;
+  color: #6c757d;
+  margin: 0;
+}
+
+.welcomeImage {
+  display: flex;
+}
+
+.welcomeImg {
+  width: 287px;
+  height: 200px;
+}
+
+.attendanceCard {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 0.5rem;
+  border-radius: 16px;
+}
+
+.attendanceTitle {
+  padding-bottom: 0.75rem;
+  margin: 0;
+}
+
+.calendarCard {
+  padding-left: 0.5rem;
+  background-color: white;
+  border-radius: 16px;
+  padding-right: 0.5rem;
+}
+
+.secondRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.personalDetailsCard {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 16px;
+  padding: 0.75rem;
+  height: fit-content;
+}
+
+.personalDetailsTitle {
+  margin: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.personalDetailsContent {
+  display: flex;
+  flex-direction: row;
+}
+
+.profileImage {
+  border-radius: 40px;
+  width: 72px;
+  height: 72px;
+  background-color: black;
+}
+
+.personalInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding-left: 0.5rem;
+}
+
+.infoLabel {
+  margin: 0;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.infoValue {
+  margin: 0;
+  font-size: 12px;
+  color: #B8B8B8;
+}
+
+.infoLabelSpaced {
+  margin: 0;
+  font-weight: bold;
+  padding-top: 0.25rem;
+  font-size: 14px;
+}
+
+.attendancePercentCard {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 16px;
+  padding: 0.75rem;
+  align-content: center;
+  height: fit-content;
+}
+
+.attendancePercentContent {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+}
+
+.attendancePercentValue {
+  margin: 0;
+}
+
+.attendancePercentLabel {
+  color: #B8B8B8;
+  font-size: 14px;
+}
+
+.upcomingClassCard {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 16px;
+  padding: 0.75rem;
+  height: fit-content;
+}
+
+.upcomingTitle {
+  font-size: 24px;
+  margin: 0;
+  margin-bottom: 1rem;
+}
+
+.upcomingContent {
+  border: 1px solid #dee2e6;
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  align-items: center;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  width: 320px;
+  height: 96px;
+  border-radius: 16px;
+}
+
+.upcomingIcon {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  width: 42px;
+  height: 45px;
+  border-radius: 5px;
+  background-color: #FFED9F;
+}
+
+.upcomingIconImg {
+  width: 24px;
+  height: 24px;
+}
+
+.upcomingTextContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.upcomingSubject {
+  font-size: 14px;
+  padding-bottom: 4px;
+  margin: 0;
+}
+
+.upcomingDescription {
+  font-size: 10px;
+  width: 209px;
+  margin: 0;
+  color: #6c757d;
+}
+
+.timetableCard {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 16px;
+  padding-top: 0.75rem;
+  padding-right: 0.75rem;
+  padding-left: 0.75rem;
+  height: 200px;
+  width: 220px;
+}
+
+.timetableDate {
+  font-weight: bold;
+  margin: 0;
+  margin-bottom: 8px;
+}
+
+.timetableDivider {
+  margin: 0 0 8px 0;
+}
+
+.timetableContent {
+  width: 100%;
+  overflow-y: auto;
+  max-height: 140px;
+  padding-right: 5px;
+}
+
+.timetableItem {
+  color: #8F8F8F;
+  font-size: 12px;
+  margin: 4px 0;
+}
+
+.customScrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.customScrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.customScrollbar::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.customScrollbar::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+.thirdRow {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 1rem;
+}
+
+.monthlyChartCard {
+  background-color: white;
+  border-radius: 16px;
+  padding: 0.75rem;
+  margin-right: 16px;
+}
+
+.monthlyChartTitle {
+  margin: 0;
+  margin-bottom: 1rem;
+}
+
+.statCard {
+  background-color: white;
+  border-radius: 16px;
+  padding: 0.75rem;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 86px;
+  width: 120px;
+  margin-right: 16px;
+}
+
+.statCardLast {
+  background-color: white;
+  border-radius: 16px;
+  padding: 0.75rem;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 86px;
+  width: 120px;
+}
+
+.statTitle {
+  margin: 0;
+  font-weight: 600;
+}
+
+.statTitlePresent {
+  color: #28a745;
+}
+
+.statTitleLate {
+  color: #ffc107;
+}
+
+.statTitleAbsent {
+  color: #dc3545;
+}
+
+.statValue {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.statValuePresent {
+  color: #28a745;
+}
+
+.statValueLate {
+  color: #ffc107;
+}
+
+.statValueAbsent {
+  color: #dc3545;
+}
+
+.fourthRow {
+  background-color: white;
+  border-radius: 16px;
+  padding: 1rem;
+}
+
+.tableTitle {
+  margin-bottom: 0.75rem;
+}
+
+.tableContainer {
+  overflow-x: auto;
+}
+
+.attendanceTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tableHeader {
+  background-color: #f8f9fa;
+  color: #333;
+  font-weight: 600;
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 2px solid #dee2e6;
+  font-size: 14px;
+}
+
+.tableCell {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e9ecef;
+  color: #495057;
+  font-size: 13px;
+}
+
+.statusBadge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.statusPresent {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.statusLate {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.statusAbsent {
+  background-color: #f8d7da;
+  color: #721c24;
+}
